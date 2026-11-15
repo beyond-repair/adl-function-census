@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-OBSERVED_ON = "2026-10-06"
+OBSERVED_ON = "2026-11-15"
 OBSERVED_SEARCH_QUERY = "user:beyond-repair"
-OBSERVED_SEARCH_TOTAL = 83
-OBSERVED_PUBLIC_REPOS_PROFILE = 78
+OBSERVED_SEARCH_TOTAL = 87
+OBSERVED_PUBLIC_REPOS_PROFILE = 82
 OBSERVED_PRIVATE_IN_PAYLOAD = 9
 # Names that exist on GitHub but are still NOT_BUILT in the locked queue.
 # Existence is not a SUPERSEDES proof and is not a module-surface audit.
