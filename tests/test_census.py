@@ -74,8 +74,8 @@ def test_engine_cli_reports_locked_snapshot():
     assert lines[-1] == "OK"
     assert "module_surfaces 3" in lines
     assert "Q-FUNC-001 THIS_REPO adl-function-census" in lines
-    assert any(line.startswith("DRIFT observed=2026-11-15 ") for line in lines)
-    assert lines[-2].startswith("DRIFT observed=2026-11-15 ")
+    assert any(line.startswith("DRIFT observed=2026-11-29 ") for line in lines)
+    assert lines[-2].startswith("DRIFT observed=2026-11-29 ")
     assert proc.stderr == ""
 
 
@@ -146,7 +146,7 @@ def test_drift_does_not_relock():
     assert SNAPSHOT_DATE == "2026-09-05"
     assert ENUMERATED_PUBLIC_REPOS == 68
     assert len(REPOS) == 57
-    assert OBSERVED_SEARCH_TOTAL == 87
+    assert OBSERVED_SEARCH_TOTAL == 90
     assert "not_a_relock" in drift_line()
     assert report["drift_line"] == drift_line()
     for name in QUEUE_NAME_EXISTS.values():
